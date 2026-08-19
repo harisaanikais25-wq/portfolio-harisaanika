@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harisaanika A Kalburgi | Portfolio</title>
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Pink Wave Background Container -->
+  <div class="wave-container">
+    <div class="wave wave1"></div>
+    <div class="wave wave2"></div>
+    <div class="wave wave3"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="logo">Harisaanika A Kalburgi<span class="highlight">.</span></div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills & Hackathons</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Landing Section -->
+    <section id="hero" class="hero-section">
+      <!-- Left Side: Enlarged Creative Illustration Visual -->
+      <div class="hero-left">
+        <div class="creative-art-card">
+          <div class="art-badge"><i class="fa-solid fa-paintbrush"></i> Creative Spectrum</div>
+          <div class="art-graphic">
+            <div class="orb pink-orb"></div>
+            <div class="orb dark-orb"></div>
+            <div class="symbol-grid">
+              <div class="grid-item">
+                <i class="fa-solid fa-code"></i>
+                <span>Development</span>
+              </div>
+              <div class="grid-item">
+                <i class="fa-solid fa-atom"></i>
+                <span>Physics</span>
+              </div>
+              <div class="grid-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Defense</span>
+              </div>
+              <div class="grid-item">
+                <i class="fa-solid fa-palette"></i>
+                <span>Art & Craft</span>
+              </div>
+            </div>
+          </div>
+          <div class="art-caption">Aspiring Indian Army Officer • CS Undergrad • Creative Explorer</div>
+        </div>
+      </div>
+
+      <!-- Right Side: Enlarged Brief Introduction -->
+      <div class="hero-right">
+        <span class="greeting-tag">Computer Science & Creative Portfolio</span>
+        <h1>Hi, I'm <span class="highlight">Hari</span></h1>
+        
+        <div class="hero-text-container">
+          <p class="hero-brief">
+            A 2nd-year CS student blending logic with creativity. From writing clean code in C & Python to expressing ideas on canvas and exploring the physics of the universe — driving towards a greater goal of serving the nation.
+          </p>
+          
+          <div class="interest-highlights">
+            <span class="interest-pill"><i class="fa-solid fa-terminal"></i> Code & Logic</span>
+            <span class="interest-pill"><i class="fa-solid fa-compass-drafting"></i> Fine Arts</span>
+            <span class="interest-pill"><i class="fa-solid fa-microscope"></i> Applied Physics</span>
+            <span class="interest-pill"><i class="fa-solid fa-medal"></i> Armed Forces Aspirant</span>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#about" class="btn btn-primary">Explore My Story <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed About Me Section -->
+    <section id="about" class="about-section">
+      <div class="section-title">
+        <h2>About <span>Me</span></h2>
+        <p>The story behind the code, art, and ambition</p>
+      </div>
+
+      <div class="about-container">
+        <!-- Photo Attachment Column -->
+        <div class="about-photo-wrapper">
+          <div class="photo-frame">
+            <img src="image.jpg" alt="Harisaanika's Photo" id="user-photo" onerror="this.src='https://via.placeholder.com/400x500/121212/ffb7c5?text=Attach+Your+Photo+Here'">
+          </div>
+        </div>
+
+        <!-- Detailed Text Column -->
+        <div class="about-details">
+          <h3>Multi-dimensional <span class="highlight">Mindset</span></h3>
+          <p class="about-bio">
+            I am a dedicated 2nd-year Computer Science undergraduate driven by an unwavering ambition to serve the nation as an Indian Army Officer. My technical journey is rooted in problem-solving through Python, C, and modern web stack basics, complemented by hands-on experience across two hackathons. Beyond code, I find deep intellectual curiosity in exploring the laws of physics and creative expression through visual arts and handcrafted projects. I believe that true innovation stems from combining disciplined leadership, structured logic, and artistic intuition. Whether debugging algorithms or sketching on canvas, I approach every challenge with purpose, precision, and resilience.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <i class="fa-solid fa-shield-halved pillar-icon"></i>
+              <h4>Army Officer Aspirant</h4>
+              <p>Driven by integrity, discipline, and a strong ambition to serve the Indian Armed Forces with pride.</p>
+            </div>
+
+            <div class="pillar-card">
+              <i class="fa-solid fa-palette pillar-icon"></i>
+              <h4>Art & Craft Enthusiast</h4>
+              <p>Passionate about visual arts, sketching, acrylic painting, and translating imagination into physical craft.</p>
+            </div>
+
+            <div class="pillar-card">
+              <i class="fa-solid fa-atom pillar-icon"></i>
+              <h4>Physics Lover</h4>
+              <p>Fascinated by mechanics, astrophysics, and understanding the core laws governing our universe.</p>
+            </div>
+
+            <div class="pillar-card">
+              <i class="fa-solid fa-laptop-code pillar-icon"></i>
+              <h4>Tech Explorer</h4>
+              <p>Hands-on experience in 2 hackathons, actively sharpening skills in Python, C, HTML/CSS, JS, and Node.js.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Hackathons Section -->
+    <section id="skills" class="skills-section">
+      <div class="section-title">
+        <h2>Tech & <span>Hackathons</span></h2>
+        <p>My foundational toolkit and practical experience</p>
+      </div>
+
+      <div class="skills-wrapper">
+        <div class="skills-list">
+          <h3>Core Technical Skills</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">C Language</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3 / Flexbox</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Node.js (Basics)</span>
+          </div>
+        </div>
+
+        <div class="hackathon-timeline">
+          <h3>Hackathon Experience</h3>
+          <div class="hackathon-card">
+            <div class="badge">Hackathon #1</div>
+            <h4>Collaborative Problem Solving</h4>
+            <p>Participated in building rapid front-end prototypes, sharpening team coordination, and working under strict deadline constraints.</p>
+          </div>
+          <div class="hackathon-card">
+            <div class="badge">Hackathon #2</div>
+            <h4>Idea to Prototype</h4>
+            <p>Developed core logic and user interface modules using HTML, CSS, and basic scripting within a 24-hour sprint.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact Section -->
+  <footer id="contact">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h2>Harisaanika A Kalburgi<span class="highlight">.</span></h2>
+        <p>Building with passion, serving with honor.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Details</h3>
+        <ul>
+          <li><i class="fa-solid fa-envelope"></i> <span>harisaanikakalburgi6@gmail.com</span></li>
+          <li><i class="fa-solid fa-phone"></i> <span>+91 6362969044</span></li>
+          <li><i class="fa-solid fa-location-dot"></i> <span>Hubli, Karnataka, India</span></li>
+          <li><i class="fa-brands fa-github"></i> <a href="https://github.com/harisaanika25-wq" target="_blank">github.com/harisaanika25-wq</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Harisaanika A Kalburgi. Designed with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
